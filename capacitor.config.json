@@ -1,0 +1,6 @@
+{
+  "appId": "com.notemobile.app",
+  "appName": "Note Mobile",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
